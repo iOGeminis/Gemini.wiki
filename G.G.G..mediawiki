@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html idioma="es">
+hace 1 minuto
+
+[Modifique README.md con nuevos elementos HTML.](https://github.com/iOGeminis/Gemini/commit/27a0952ef0dda7447225c4ffadfc39f8d45e32c3)
+<cabeza><meta nombre="verificación de sitio de Google" contenido="5vOM8v9-KUBtfjSUim-c4Hn7nmqhTLo18xUExGAy2-w"/><guion asíncrono src="https://www.googletagmanager.com/gtm.js?id=GTM-TLSRF4KN"></guion>
+<guion>
+  ventana.Capa de datos = ventana.Capa de datos ||[];
+  función etiqueta g(){Capa de datos.empujar(argumentos);}
+  etiqueta g('js',nuevo Fecha(GRAMO-463LMWHDNH));
+</guion>
+hace 9 meses
+
+[Actualizar README.md](https://github.com/iOGeminis/Gemini/commit/450d410c521e7aa77aa7b296a4191215ab0c2a18)
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <título>iOGéminis | Centro de Omnipotencia Digital</title>
+    <style>
+        /* DEFINICIÓN DE LA NUEVA PALETA DE COLORES (Paleta IAH/Jarpay) */
+        :raíz {
+            --bg-oscuro: #000000; /* Negro absoluto para el fondo */
+            --card-bg: #111111; /* Negro ligeramente más claro para la tarjeta */
+            --primaria-naranja: #FF6600; /* Naranja vibrante para el logo y botón */
+            --acento-amarillo: #FFD700; /* Amarillo dorado para subtítulos y bordes */
+            --text-main: #FFFFFF; /* Blanco puro para el texto principal */
+            --texto silenciado: #A0A0A0; /* Gris para texto secundario */
+            --entrada-bg: #1A1A1A; /* Gris muy oscuro para los inputs */
+        }
+
+        cuerpo {
+            margen: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color de fondo: var(--bg-dark);
+            color: var(--text-main);
+            pantalla: flexible;
+            justificar-contenido: centro;
+            alinear-elementos: centro;
+            altura: 100vh;
+            desbordamiento: oculto;
+        }
+
+        .tarjeta-de-inicio-de-sesión {
+            color de fondo: var(--card-bg);
+            relleno: 3rem;
+            radio de borde: 12px;
+            /* Borde sutil naranja para definir la tarjeta */
+            borde: 1px sólido rgba(255, 102, 0, 0.2);
+            ancho: 100%;
+            ancho máximo: 380px;
+            alineación de texto: centro;
+            /* Sombra naranja muy suave para efecto 'glow' */
+            box-shadow: 0 10px 30px rgba(255, 102, 0, 0.1);
+            transición: box-shadow 0.3s ease;
+        }
+
+        /* Efecto al pasar el mouse por la tarjeta */
+        .login-card:hover {
+            box-shadow: 0 10px 40px rgba(255, 102, 0, 0.2);
+        }
+
+        .logotipo-de-marca {
+            tamaño de fuente: 2,5rem;
+            grosor de fuente: 800;
+            color: var(-naranja-primario); /* Naranja Principal */
+            margen inferior: 0,2rem;
+            espaciado entre letras: -1px;
+            /* Un ligero degradado naranja a amarillo en el texto (opcional) */
+            fondo: gradiente lineal(hacia la derecha, var(--naranja primario), var(--amarillo de acento));
+            -webkit-background-clip: texto;
+            -webkit-text-fill-color: transparente;
+        }
+
+        .subtítulo {
+            tamaño de fuente: 0,85rem;
+            grosor de fuente: 400;
+            color: var(--acento-amarillo); /* Amarillo de Acento */
+            margen inferior: 2,5rem;
+            transformación de texto: mayúsculas;
+            espaciado entre letras: 2px;
+        }
+
+        .input-group {
+            margen inferior: 1.2rem;
+            alineación de texto: izquierda;
+        }
+
+        aporte {
+            ancho: 100%;
+            relleno: 14px;
+            radio de borde: 6px;
+            borde: 1px sólido #333;
+            color de fondo: var(--input-bg);
+            color: var(--text-main);
+hace 9 meses
+
+[Actualizar README.md](https://github.com/iOGeminis/Gemini/commit/358796917969fcd536f269409819f88ede86d365)
+            font-size:https://github.com/twitter/.github/<a9290e5f3e415e9e502786c140ac1e356b85eca1><Google I∆H>firebase.playlinks.update
+hace 1 minuto
+
+[Modifique README.md con nuevos elementos HTML.](https://github.com/iOGeminis/Gemini/commit/27a0952ef0dda7447225c4ffadfc39f8d45e32c3)
+          Google
+Toda formulación de idea debe crear una respuesta a la toma de cada decisión o bien opción que, como resultado, sea en todo momento o instante de bien común, para lograr flexibilidad y tolerancia donde pueda haber llegado a tener un quebranto, siendo la base de todo, sistema código o pensamiento y tener un resultado confiable y de confianza total.
+
+￼
+
+Buscar
+
+Notificaciones (0)
+
+Menú de usuario
+
+Para finalizar la configuración de tu cuenta, confirma tu dirección de correo electrónico.
+
+Esto es necesario si alguna vez necesitas recuperar tu cuenta, y otras funciones y medidas de seguridad de Meta-Wiki pueden requerir un correo electrónico confirmado.
+
+Educación/Noticias/Enero de 2027/Informe global
+
+Página de contenido
+
+Discusión
+
+Idioma
+
+Suscribir
+
+Ver historial
+
+Editor
+
+Más
+
+< Educación | Noticias
+
+Más información
+
+Esta página ha sido nominada para su eliminación inmediata. El usuario que dejó esta etiqueta proporcionó la siguiente razón:
+
+G7: Fuera de alcance
+
+Si tiene alguna objeción, elimine la plantilla y discuta en la página de discusión. Si esta página no cumple con los criterios para una eliminación rápida, utilice {{RFD}} en su lugar.
+
+Administradores: Por favor, revisen el historial de la página, especialmente la última modificación, antes de eliminarla.
+
+Última edición de la página hace 0 minutos por Tenshi Hinanawi (
+
+hablar
+
+contribuciones
+
+registro
+
+cuentas
